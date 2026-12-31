@@ -23,6 +23,7 @@ If you are a content creator, archivist, or developer looking for fast and safe 
 
 * [Cobalt.tools](https://cobalt.tools/) - A great, open-source media downloader that supports Twitter and other platforms without ads. 
 * [TwitterVideoDownloader](https://twittervideodownloader.com/) - Classic tool specifically for pulling MP4s from X. 
+* [TwitterGIF](https://twittergif.com/twitter-gif-downloader) - Save an animation from a public X post as its original MP4 or convert it to a GIF. Free GIF exports include a watermark.
 
 ## 🎧 Audio & MP3 Extractors
 
